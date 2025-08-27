@@ -1,53 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <style>
-        body {
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
-    padding: 0;
-}
-
-ul {
-    list-style-type: none;
-    margin: 0; 
-    padding: 0;
-    overflow: hidden;
-    background-color: blanchedalmond;
-}
-
-li {
-    float: left; 
-}
-
-li a {
-    display: block;
-    padding: 14px 16px; 
-    color: black;
-    text-align: center;
-    text-decoration: none;
-}
-
-li a:hover {
-    background-color: grey;
-    font-size: 20px;
-    transition: all 500ms;
-}
-
-    </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio</title>
-    <link rel="stylesheet" href="style.css">
+    <style>
+      .navbarobject {
+        width: 200%;
+        height: 100px;
+        border: none;
+        margin-bottom: 20px;
+      }
+      nav {
+list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: blanchedalmond;
+            float: left;
+}
+
+naV a {
+     display: inline-block;
+            padding: 15px;
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 14px 16px;
+            text-decoration: none;
+
+}
+
+nav a:hover{
+            background-color: grey;
+            font-size: 30px;
+            transition: all 1000ms;
+            font-size-adjust: 20px;
+}
+    </style>
 </head>
 <body>
-     <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="trayectoria.html">Trayectoria</a></li>
-        <li><a href="hobbies.html">Hobbies</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-    </ul>
-
+    <object
+    data="navbar.html"
+    type="text/html"
+    title="Barra de navegación"
+    class="navbar-object">
+  </object>
     <h1>Bienvenido a mi Página Personal</h1>
     <p>Esta es la sección de inicio.</p>
 </body>
